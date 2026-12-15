@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<csp_whitelist xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Csp:etc/csp_whitelist.xsd">
+    <policies>
+        <policy id="script-src">
+            <values>
+                <value id="liqpay_static" type="host">static.liqpay.ua</value>
+            </values>
+        </policy>
+        <policy id="form-action">
+            <values>
+                <value id="liqpay_action" type="host">www.liqpay.ua</value>
+            </values>
+        </policy>
+        <policy id="connect-src">
+            <values>
+                <value id="liqpay_connect" type="host">www.liqpay.ua</value>
+            </values>
+        </policy>
+    </policies>
+</csp_whitelist>

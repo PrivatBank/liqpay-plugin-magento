@@ -1,0 +1,28 @@
+{
+  "name": "liqpaymagento/liqpay",
+  "description": "LiqPay Payment",
+  "type": "magento2-module",
+  "version": "1.0.0",
+  "license": "Apache-2.0",
+  "authors": [
+    {
+      "name": "Volodymyr Konstanchuk",
+      "email": "vova.konstanchuk@gmail.com",
+      "homepage": "http://konstanchuk.com"
+    }
+  ],
+  "require": {
+    "php": "^8.1",
+    "liqpay/liqpay": "^1.4"
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true,
+  "autoload": {
+    "files": [
+      "registration.php"
+    ],
+    "psr-4": {
+      "LiqpayMagento\\LiqPay\\": ""
+    }
+  }
+}
