@@ -10,6 +10,20 @@ Magento 2 module that adds [LiqPay](https://www.liqpay.ua) as a payment method. 
 
 ## Installation
 
+### Composer (from GitHub)
+
+The package is installed directly from the GitHub repository (it is not published on Packagist):
+
+```bash
+composer config repositories.liqpay vcs https://github.com/PrivatBank/liqpay-plugin-magento
+composer require privatbank/liqpay-plugin-magento
+bin/magento module:enable LiqpayMagento_LiqPay
+bin/magento setup:upgrade
+bin/magento setup:di:compile
+bin/magento setup:static-content:deploy -f
+bin/magento cache:flush
+```
+
 ### Manual
 
 1. Copy the module into your Magento root:
@@ -18,10 +32,9 @@ Magento 2 module that adds [LiqPay](https://www.liqpay.ua) as a payment method. 
    cp -r app/code/LiqpayMagento <magento-root>/app/code/
    ```
 
-2. Install the dependency and enable the module:
+2. Enable the module:
 
    ```bash
-   composer require liqpay/liqpay:^1.4
    bin/magento module:enable LiqpayMagento_LiqPay
    bin/magento setup:upgrade
    bin/magento setup:di:compile

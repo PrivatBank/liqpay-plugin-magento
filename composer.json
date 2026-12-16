@@ -1,0 +1,25 @@
+{
+  "name": "privatbank/liqpay-plugin-magento",
+  "description": "LiqPay payment method module for Magento 2",
+  "type": "magento2-module",
+  "license": "Apache-2.0",
+  "authors": [
+    {
+      "name": "PrivatBank"
+    }
+  ],
+  "require": {
+    "php": "^8.1",
+    "ext-curl": "*"
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true,
+  "autoload": {
+    "files": [
+      "app/code/LiqpayMagento/LiqPay/registration.php"
+    ],
+    "psr-4": {
+      "LiqpayMagento\\LiqPay\\": "app/code/LiqpayMagento/LiqPay/"
+    }
+  }
+}
